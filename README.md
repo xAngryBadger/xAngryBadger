@@ -182,7 +182,6 @@
 ### Educação & Certificações
 
 **Cruzeiro do Sul** · Engenharia de Computação · 2024 — 2028 · *em andamento (6º período)*
-**SENAC EAD** · Técnico em Análise de Sistemas · 2024 — 2026
 **UFSJ** · Engenharia Química · 2022 — 2024 · *transição para Computação*
 
 **Cisco Networking Academy** — Python Essentials 1 & 2 · Data Science Essentials · Data Analytics Essentials · Networking Basics (120h) · Introdução à Cibersegurança
@@ -193,7 +192,6 @@
 <summary><b>🇺🇸 English version</b></summary>
 
 **Cruzeiro do Sul** · Computer Engineering · 2024 — 2028 · *in progress (6th semester)*
-**SENAC EAD** · Systems Analysis Technician · 2024 — 2026
 **UFSJ** · Chemical Engineering · 2022 — 2024 · *pivot to CS*
 
 **Cisco Networking Academy** — Python Essentials 1 & 2 · Data Science · Data Analytics · Networking Basics (120h) · Intro to Cybersecurity
