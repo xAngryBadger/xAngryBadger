@@ -3,12 +3,12 @@
 <td width="70%" align="left" valign="top">
 
 # Isaac Nathan
-**Engenheiro de Software · IA Aplicada · Cloud (Azure) · Full-Stack**
+**Rising Software Engineer Backend · IA Aplicada & Machine Learning · Cloud (Azure) · Full-Stack**
 
 [![Portfolio](https://img.shields.io/badge/Portf%C3%B3lio-isaac%20vitae-456A4B?style=flat-square)](https://xangrybadger.github.io/isaac-vitae/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Isaac%20Nathan-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/isaac-nathan-da-silva-barbosa-815b212ab/)
 [![Email](https://img.shields.io/badge/Email-isaacnathandasilva-D4A017?style=flat-square&logo=gmail)](mailto:isaacnathandasilva@gmail.com)
-[![Localização](https://img.shields.io/badge/Mariana-MG-5D5A55?style=flat-square)](#)
+[![Localização](https://img.shields.io/badge/Lagoa_Santa-MG-5D5A55?style=flat-square)](#)
 
 </td>
 <td width="30%" align="right" valign="top">
@@ -19,14 +19,14 @@
 </tr>
 </table>
 
-**🇧🇷 PT-BR** — Engenheiro de Software na NTT Data (GDNE), no projeto Bradesco: atuo com Java e Spring Boot no backend, Angular no frontend e plataformas de IA multi-agente em produção, integrando mainframe CICS/COBOL como API REST. Anteriormente, migrei +500 GB de dados legados para Azure Cosmos DB com zero downtime (Meritage Homes, EUA) e construí apps offline-first em Flutter e motores de planejamento operacional em Python/FastAPI. Também mantenho relatórios de divulgação responsável reportados via CERT.br/CTIR Gov.
+**🇧🇷 PT-BR** — Rising Software Engineer Backend na NTT Data (GDN-e), em projetos Bradesco: microsserviço Java/Spring Boot que expõe dados de mainframe como API REST (SARH, publicado em homologação) e documentação técnica/portal de APIs da BIA Tech Chat, plataforma de IA para times de tecnologia. Machine learning é uma das minhas trilhas: ForestAI com PyTorch/DeepForest, treinado em GPU local. Anteriormente, migrei +500 GB de dados legados para Azure Cosmos DB com zero downtime (Meritage Homes, EUA) e construí apps offline-first em Flutter e motores de planejamento operacional em Python/FastAPI. Também mantenho relatórios de divulgação responsável reportados via CERT.br/CTIR Gov.
 
 > Stack do dia: Java · Spring Boot · Python · FastAPI · Angular · React · TypeScript · Flutter · Azure · Azure Cosmos DB · Docker · PyTorch · API REST · Mainframe (CICS/COBOL)
 
 <details>
 <summary><b>🇺🇸 English version</b></summary>
 
-**🇺🇸 English** — Software Engineer at NTT Data (GDNE) on the Bradesco project: Java and Spring Boot on the backend, Angular on the frontend, and multi-agent AI platforms in production, integrating CICS/COBOL mainframes as REST APIs. Previously migrated 500+ GB of legacy data to Azure Cosmos DB with zero downtime (Meritage Homes, USA) and built offline-first Flutter apps and operational planning engines in Python/FastAPI. I also maintain responsible-disclosure reports filed through CERT.br/CTIR Gov.
+**🇺🇸 English** — Rising Software Engineer (Backend) at NTT Data (GDN-e), on Bradesco projects: a Java/Spring Boot microservice exposing mainframe data as a REST API (SARH, published to staging/homologation) and technical documentation/API portal work on BIA Tech Chat, an AI platform for engineering teams. Machine learning is one of my tracks: ForestAI with PyTorch/DeepForest, trained on a local GPU. Previously migrated 500+ GB of legacy data to Azure Cosmos DB with zero downtime (Meritage Homes, USA) and built offline-first Flutter apps and operational planning engines in Python/FastAPI. I also maintain responsible-disclosure reports filed through CERT.br/CTIR Gov.
 
 </details>
 
@@ -74,7 +74,7 @@
 
 **2025** — Contrato freelance com a **Meritage Homes** (Orlando/EUA): migrei +500 GB de dados legados para Azure Cosmos DB com zero downtime e construí agente de PDF multilíngue (PT/EN/ES) com entrega por WhatsApp. Paralelamente, na **Paware Softwares**, arquitetei o pipeline de geração de mídia do **HelloSocial** (GPT-4.1, Flux, DALL-E 3) e a base do **HarpIA**.
 
-**2026** — **NTT Data (GDNE), projeto Bradesco**: microsserviço Java/Spring Boot expondo dados de mainframe CICS/COBOL como API REST, testes ponta a ponta e observabilidade na plataforma de IA multi-agente (BIA Tech Chat), frontend Angular. Também construí o **HarpIA** (motor de automação criativa multi-modelo) e reportei vulnerabilidades via CERT.br/CTIR Gov.
+**2026** — **NTT Data (GDNE), projeto Bradesco**: microsserviço Java/Spring Boot expondo dados de mainframe como API REST (SARH, homologação), documentação técnica e portal de APIs da BIA Tech Chat. Também construí o **HarpIA** (motor de automação criativa multi-modelo) e reportei vulnerabilidades via CERT.br/CTIR Gov.
 
 <details>
 <summary><b>🇺🇸 English version</b></summary>
@@ -85,7 +85,7 @@
 
 **2025** — Freelance contract with **Meritage Homes** (USA): migrated 500+ GB of legacy data to Azure Cosmos DB with zero downtime, built a multilingual (PT/EN/ES) PDF agent with WhatsApp delivery. Concurrently at **Paware Softwares**, architected the **HelloSocial** media-generation pipeline (GPT-4.1, Flux, DALL-E 3) and the foundation of **HarpIA**.
 
-**2026** — **NTT Data (GDNE), Bradesco project**: Java/Spring Boot microservice exposing CICS/COBOL mainframe data as REST APIs, end-to-end testing and observability on the multi-agent AI platform (BIA Tech Chat), Angular frontend. Also built **HarpIA** and filed vulnerability reports through CERT.br/CTIR Gov.
+**2026** — **NTT Data (GDNE), Bradesco project**: Java/Spring Boot microservice exposing mainframe data as a REST API (SARH, staging/homologation), technical documentation and API portal work on BIA Tech Chat. Also built **HarpIA** and filed vulnerability reports through CERT.br/CTIR Gov.
 
 </details>
 
@@ -93,24 +93,24 @@
 
 ### Experiência Profissional
 
-> **NTT Data (GDNE) — Engenheiro de Software** · projeto Bradesco · `Ago 2026 — atual · Remoto`
+> **NTT Data (GDN-e) — Rising Software Engineer (Backend)** · projeto Bradesco · `Ago 2026 — atual · Remoto`
 >
-> - Microsserviço em Java/Spring Boot que expõe dados cadastrais de mainframe CICS/COBOL como API REST (OpenAPI/Swagger, JWT), em produção.
-> - Testes ponta a ponta na plataforma de IA multi-agente (BIA Tech Chat): documentação de fluxos, diagramas técnicos, testes de prompt injection e roteamento, e testes automatizados de observabilidade das responses.
-> - Frontend Angular, automação de testes, dados sintéticos e análise de performance (Dynatrace, Elasticsearch).
+> - SARH: microsserviço Java/Spring Boot de consulta a dados de funcionários em mainframe (SARH9001/SARH9004 via Conecta), exposto como API REST. Entrega da API v3 do SARH9004: catálogo de 134 campos, decodificação EBCDIC/campos empacotados, gateway Axway, contrato OpenAPI e publicação em homologação. Mais de 200 testes automatizados; esteira com SonarQube, Mend, Checkmarx, GitHub Actions e Docker/GitOps.
+> - BIA Tech Chat: documentação técnica e portal de referência de APIs, arquitetura e indexação, proposta de migração para orquestrador A2A, SPEC/ADR, agente de IA e sete skills de documentação. Proposta de nova mascote do produto (criada, não adotada).
+> - Guias para consumidores das APIs e orientação às áreas envolvidas.
 
-> **Meritage Homes — Engenheiro de Software (Freelancer)** · Orlando/EUA · `Out 2025 — Mai 2026 · Remoto`
+> **Meritage Homes — Desenvolvedor de Software (Freelancer)** · Orlando/EUA · `Out 2025 — Dez 2025 · Remoto`
 >
 > - Migrei +500 GB de dados legados para Azure Cosmos DB — extração automatizada, validação de schema e rollback automático, sem interromper a operação.
 > - Resolvi inconsistências cross-platform de MIME types (Android vs iOS) por camada de abstração própria.
 > - Construí agente de geração de PDF multilíngue (PT/EN/ES) em tempo real, com entrega por WhatsApp e indexação de documentação técnica.
 
-> **Paware Softwares — Engenheiro de Software Full-Stack** · `Out 2025 — Mai 2026 · Remoto`
+> **Paware Softwares — Desenvolvedor Full-Stack** · `Out 2025 — Mai 2026 · Remoto`
 >
 > - Arquitetei pipeline assíncrono de geração de mídia (HelloSocial) — GPT-4.1, Flux Kontext Pro, DALL-E 3 e APIs de design, com fallback local para SQLite.
 > - Implementei ambientes Docker para testes de agentes de IA conversacionais.
 
-> **Inovesa Florestal — Engenheiro Full-Stack & Mobile (Freelancer)** · `Mai 2026 — atual · Mariana, MG`
+> **Inovesa Florestal — Desenvolvedor Full-Stack & Mobile (Freelancer)** · `Mai 2026 — atual · Remoto`
 >
 > - Líder técnico de app Flutter offline-first para inventário florestal, com motor de sincronização próprio.
 > - Motor de planejamento operacional em Python/FastAPI (Orca) e painéis administrativos React/TypeScript.
@@ -122,16 +122,16 @@
 <details>
 <summary><b>🇺🇸 English version</b></summary>
 
-> **NTT Data (GDNE) — Software Engineer** · Bradesco project · `Aug 2026 — present · Remote`
-> Java/Spring Boot microservice exposing CICS/COBOL mainframe data as REST APIs; end-to-end testing, documentation and observability on the multi-agent AI platform; Angular frontend.
+> **NTT Data (GDN-e) — Rising Software Engineer (Backend)** · Bradesco projects · `Aug 2026 — present · Remote`
+> SARH Java/Spring Boot microservice exposing mainframe employee data as a REST API (API v3, 134-field catalog, Axway gateway, OpenAPI, published to staging/homologation, 200+ automated tests); BIA Tech Chat technical documentation and API portal, SPEC/ADR, AI agent and documentation skills.
 
-> **Meritage Homes — Software Engineer (Freelance)** · USA · `Oct 2025 — May 2026 · Remote`
+> **Meritage Homes — Software Developer (Freelance)** · USA · `Oct 2025 — Dec 2025 · Remote`
 > Migrated 500+ GB of legacy data to Azure Cosmos DB with zero downtime; cross-platform MIME type resolution; multilingual PDF agent with WhatsApp delivery.
 
-> **Paware Softwares — Full-Stack Engineer** · `Oct 2025 — May 2026 · Remote`
+> **Paware Softwares — Full-Stack Developer** · `Oct 2025 — May 2026 · Remote`
 > Architected the HelloSocial async media-generation pipeline (GPT-4.1, Flux, DALL-E 3); Docker environments for AI agent testing.
 
-> **Inovesa Florestal — Full-Stack & Mobile Engineer (Freelance)** · `May 2026 — present`
+> **Inovesa Florestal — Full-Stack & Mobile Developer (Freelance)** · `May 2026 — present`
 > Technical lead on an offline-first Flutter forest-inventory app; Python/FastAPI planning engine (Orca); React/TypeScript admin panels.
 
 > **Responsible Disclosure** · `Mar 2026 — present`
@@ -211,4 +211,4 @@
 
 ---
 
-Mariana, MG — Brazil · Open to AI / Cloud / Full-Stack engineering roles
+Lagoa Santa, MG — Brazil · Open to remote Backend Java / Machine Learning & Applied AI / Full-Stack roles
